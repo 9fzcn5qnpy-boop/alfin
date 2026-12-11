@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Alfin: ролик с промокодом</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100dvh;background:#f5f5f7;color:#1d1d1f;font-family:-apple-system,"SF Pro Display",system-ui,sans-serif;display:flex;align-items:center;justify-content:center;gap:72px;padding:32px 24px}
+main{width:100%;max-width:380px}h1{font-size:38px;line-height:1.08;letter-spacing:-.03em;margin:0 0 28px}
+label{display:block;font-size:15px;color:#6e6e73;margin-bottom:8px}
+input{width:100%;height:64px;border:2px solid #d2d2d7;border-radius:18px;background:#fff;padding:0 20px;font:600 26px -apple-system,system-ui,sans-serif;color:#1d1d1f;outline:0;-webkit-appearance:none}input:focus{border-color:#4a3cff}
+button{position:relative;overflow:hidden;width:100%;height:64px;margin-top:14px;border:0;border-radius:18px;background:#4a3cff;color:#fff;font:600 20px -apple-system,system-ui,sans-serif;cursor:pointer}button:disabled{background:#b9b5ee;cursor:default}button:focus-visible{outline:3px solid #a9a2ff}
+button i{position:absolute;inset:0;background:#4a3cff;transform:scaleX(0);transform-origin:0 0}button span{position:relative}
+p{font-size:15px;line-height:1.4;color:#6e6e73;min-height:42px;margin:14px 0 0}
+canvas,video{height:min(82vh,760px);aspect-ratio:9/16;border-radius:28px;box-shadow:0 20px 60px #1d1d1f22;display:block;background:#f2f2f4}[hidden]{display:none!important}
+@media(max-width:820px){body{flex-direction:column;justify-content:flex-start;gap:20px}h1{font-size:32px;margin-bottom:20px}canvas,video{height:auto;width:min(100%,300px)}}
+</style></head><body><main><h1>Ролик с промокодом блогера</h1><label for="c">Промокод</label><input id="c" value="PROMO10" maxlength="16" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false"><button id="b"><i id="bar"></i><span id="bt">Собрать ролик</span></button><p id="s" role="status"></p></main><canvas id="v" width="1080" height="1920"></canvas><video id="pv" hidden controls playsinline></video>
+<script src="data.js"></script><script src="mediabunny.js"></script><script src="app.js"></script></body></html>
